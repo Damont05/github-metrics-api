@@ -9,6 +9,9 @@ import { DocumentBuilder, SwaggerModule } from '@nestjs/swagger';
 async function bootstrap() {
   const app = await NestFactory.create(AppModule);
 
+  //enabled CORS - open
+  app.enableCors();
+
   // Validation global
   app.useGlobalPipes(
     new ValidationPipe({
